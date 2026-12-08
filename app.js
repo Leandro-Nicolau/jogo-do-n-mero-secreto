@@ -66,7 +66,7 @@ function limparCampo() {
 }
 
 function reiniciarJogo() {
-    numeroSecreto = gerarNumeroAleatorio
+    numeroSecreto = gerarNumeroAleatorio();
     limparCampo();
     tentavias = 1
     exibirMensagemInicial();
