@@ -2,6 +2,8 @@ let listaDeNumerosSortedos = [];
 let numeroLimite = 10;
 let numeroSecreto = gerarNumeroAleatorio();
 let tentavias = 1;
+console.log("JavaScript carregado!");
+console.log("Número secreto:", numeroSecreto);
 
 function exibirTextoNaTela(tag, texto) {
     let campo = document.querySelector(tag);
@@ -69,6 +71,10 @@ function limparCampo() {
 function reiniciarJogo() {
     numeroSecreto = gerarNumeroAleatorio();
     limparCampo();
+    tentavias = 1;
+    exibirMensagemInicial();
+    document.getElementById('reiniciar').setAttribute('disabled', true);
+}
     tentavias = 1
     exibirMensagemInicial();
     document.getElementById('reiniciar').setAttribute('disabled', true)
